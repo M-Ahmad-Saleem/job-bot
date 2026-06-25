@@ -4,8 +4,8 @@ import os
 # APNI SETTINGS YAHAN FILL KARO
 # =============================================
 
-TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "8957143376:AAEYCjiPh1-MPtXozLFAe4qZMf14iSEPXPQ")
-TELEGRAM_CHAT_ID   = os.environ.get("TELEGRAM_CHAT_ID",   "8950125724")
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+TELEGRAM_CHAT_ID   = os.environ.get("TELEGRAM_CHAT_ID",   "YOUR_CHAT_ID_HERE")
 
 # LinkedIn credentials (GitHub Secrets mein daalo)
 LINKEDIN_EMAIL    = os.environ.get("LINKEDIN_EMAIL",    "your@email.com")
